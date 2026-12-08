@@ -1,0 +1,580 @@
+- ヘブラ 1 / タバンタ:
+  - _Map%::Warp<Shrine::ShadaNaw,1:00>:
+      color: "#bbbbff"
+
+  - _wb::speed<6:30>
+
+  - _Boss::Talus::Frost:
+      coord: [-3073.50, 478.42, -2918.50]
+      comment: バクダン矢
+
+  - _wb<7:00>
+
+  - _Korok::H33
+
+  - リーバルの猛り .dir([3:00]):
+      comment: .gale(リーバルの猛り１)
+
+  - _Korok::H34
+
+  - リーバルの猛り + WBH .dir([6:00]):
+      comment: .gale(リーバルの猛り２)
+
+  - _Korok::H46
+
+  - _wb::hight<5:00>
+
+  - _Korok::H48:
+      comment: 崖際
+
+  - WBH .dir([12:00]) + 登る:
+      comment: 飛んだら四角起爆
+
+  - _Korok::H49:
+      comment: 上を向いてラグ回避
+
+  - _run<1:00>:
+      coord: [-2864,-2428.837103]
+
+  - _Korok::H50::Away<white>:
+      comment: shoot .dir([2:30]) レースコログの近く
+
+  - _Korok::H47::Away<white>:
+      comment: shoot .dir([11:00])
+
+  - _wb::hight<0:30>:
+      coord: [-2849.3125,-2634.714272]
+
+  - _Korok::H44::Away<white>:
+      comment: 崖際の下、バクダン矢
+
+  - 盾サーフィン .dir([4:00])
+
+  - _Korok::H45
+
+  - WBH .dir([6:30]) + 滑空 .dir([5:30])
+
+  - _Korok::H56
+
+  - _wb<2:00>
+
+  - _Korok::H51
+
+  - _wb::speed<3:30>
+
+  - 扉を倒す:
+      icon: imp.
+      coord: [-2443.5625,-2295.045705]
+      comment: .link([参考動画]https://twitter.com/ikurapan_botw/status/1531399333840850945)
+      notes: 雪玉を坂に転がし、扉に当たる少し前でビタロ、赤まで溜めて扉にぶつける
+
+  - _Shrine::GeeHarah:
+      comment: エレベータ左から右にWB
+      notes: バレットタイム遅め
+
+  - リーバル + 空中WB .dir([11:30]) + 空中WB .dir([4:00]):
+      banner: true
+      comment: .gale(リーバルの猛り３)
+      movements:
+        - to: [-2415.75,-2287.184383]
+        - to: [-2425.5,-2396.796946]
+
+  - _Korok::H57
+
+  - _wb<8:00>
+
+  - _Shrine::LannoKooh:
+      comment: 洞窟の中、アイスメーカー装備
+
+  - _Korok::H64:
+      comment: 祠の後ろ
+
+  - 氷を作ってから泳ぐ .dir([6:00]):
+      coord: [-2627.1875,-2005.80934]
+
+  - _wb<2:00>
+
+  - _Korok::H61:
+      comment: 丘の上
+
+  - _Sit::Night:
+      comment: .dir(空を見上げずに地面を映す)
+      notes: '[9:30]を向く'
+
+  - _wb<4:00>:
+      comment: .dir(オルドラが出現しているか確認)
+
+  - _TowerMap%::Hebra
+
+  - _wb::square<2:30>:
+      comment: 飛んだら丸起爆
+
+  - _Location::PondosLodge
+
+  - 西側の木からWB .dir([8:00])
+
+  - _Korok::H67:
+      presets: _Discover<タバンタ村跡>
+
+  - 盾サーフィン .dir([6:30])
+
+  - _Korok::H70
+
+  - _wb::hight<8:30>
+
+  - _Korok::H69
+
+  - WBS オルドラの角を撃つ:
+      icon: imp.
+      coord: [-2466,-1502.2020]
+      notes: 間に合わなさそうなら先に撃っておく
+
+  - _Shrine::ShiraGomar:
+      notes: エレベーター左からWB、四角起爆してWB [8:00]
+
+  - WB + 空中WB .dir([10:00])
+
+  - _Korok::H72:
+      comment: 風車のてっぺん
+
+  - _wb<10:00>
+
+  - _Korok::T18:
+      comment: 木の先端
+
+  - _wb::hight<12:00>
+
+  - _Boss::Talus::Rare:
+      coord: [-2864.50, 408.98, -1825.91]
+
+  - _wb<1:30>
+
+  - _Korok::H65:
+      comment: 木の先端
+
+  - _wb<8:00>
+
+  - _Korok::H66:
+      comment: 氷を作ってから飛び込む
+
+  - _wb<7:00>
+
+  - _Korok::T19
+
+  - _Map%::Warp<Shrine::ShadaNaw,0:30>:
+      color: "#ffff00"
+
+  - WB .dir([5:00]) + 空中WB .dir([3:00]) + 空中WB .dir([6:00]):
+      banner: true
+      movements:
+        - to: [-2946.5,-3113.5]
+        - to: [-2788,-3114]
+
+  - _Korok::H28:
+      comment: 山頂
+
+  - _Sit::Night:
+      comment: 必要なら夜にする
+
+  - 南東の空を見る:
+      icon-doc: imp.
+      comment: 光柱が出るまでカメラにいれておく
+      notes: 9pm ~ ?am
+
+  - 落ちる .dir([7:30]):
+      notes: 落ちながら盾サーフィンでskewを消す
+
+  - _Shrine::GomaAsaagh:
+      comment: ビタロック+古代矢OGEB2HS(極位)
+
+  - _run<7:30>
+
+  - _Korok::H35
+
+  - _wb<4:00>
+
+  - _Korok::H36
+
+  - WB .dir([8:00]) + 空中WB .dir([10:00])
+
+  - 光輪スタート:
+      icon: imp.
+      movements:
+        - to: [-2629,-2691.5]
+        - to: [-2792.125,-2810.625]
+
+  - _chest::special<サルベージャーレッグ>:
+      comment: 光輪くぐりの途中に宝箱を開ける
+      movements:
+        - to: [-2747.40, 636.86, -2727.30]
+        - to: [-2605.00, 583.00, -2652.00]
+
+  - 光輪くぐりを終わらせる:
+      icon: imp.
+      movements:
+        - to: [-2575.10, 578.92, -2648.00]
+        - to: [-2478.80, 557.90, -2650.40]
+        - to: [-2401.80, 542.60, -2671.80]
+        - to: [ -2380.60, 525.25, -2727.60]
+        - to: [ -2399.80, 514.90, -2800.50]
+        - to: [-2424.80, 498.50, -2891.60]
+        - to: [-2429.21, 489.01, -2961.43]
+        - to: [-2379.90, 473.60, -3090.80]
+        - to: [-2300.00, 456.55, -3116.60]
+        - to: [-2239.00, 447.70, -3118.10]
+        - to: [-2195.09, 443.89, -3156.53]
+
+  - _Shrine::KiahToza:
+      comment: .link([参考動画]https://youtu.be/T4ALHtxoh7o?t=2453)
+      notes: WB [5:00] からカメラ壁抜け、左下入れてすぐX2連打
+
+  - _wb::hight<6:00>
+
+  - _Boss::Talus::Frost:
+      coord: [-2144.88, 491.27, -3082.59]
+      comment: .fury(ウルボザの怒り１～３)
+
+  - _wb<7:00>
+
+  - _Korok::H31
+
+  - _wb<10:00>
+
+  - _Korok::H29
+
+  - 盾サーフィン .dir([2:30])
+
+  - _Korok::H30
+
+  - _wb<11:00>:
+      comment: ディレイを入れて角度をつける
+
+  - _Shrine::RokUwog:
+      comment: エレベータ右からWB .dir([8:00])
+
+  - WBH .dir([12:00]) + 空中WB .dir([2:00]):
+      comment: 祠の裏から, 天井にぶつからないように
+      movements:
+        - to: [-2400.180192,-3235.089915]
+        - to: [-2400.867707,-3328.671681]
+
+  - _Korok::H13
+
+  - _wb<1:30>
+
+  - _Korok::H05:
+      comment: バレットタイム有効
+
+  - _wb::speed<3:00>
+
+  - _Shrine::ShaGehma
+
+  - _wb<5:00>
+
+  - _Korok::H14
+
+  - _wb::midair<1:00>
+
+  - _Korok::H06
+
+  - WBH + 空中WB .dir([3:30])
+
+  - _Shrine::QazaTokki:
+      presets: _Discover<北ローメイ城跡>
+
+  - 階段左からWBH .dir([6:00]):
+      movements:
+        - to: [-847.625,-3534.75]
+        - to: [-848,-3402]
+
+  - _Korok::H16::Away<white>:
+      comment: バクダン矢
+
+  - _wb::midair<9:00>
+
+  - _Korok::H15
+
+  - WBH .dir([8:30]) + WB .dir([7:00]):
+      comment: 2回目のWBは高く
+      movements:
+        - to: [-1202,-3351.4375]
+        - to: [-1258.125,-3225.625]
+
+  - _Korok::H22::Away<white>:
+      comment: バクダン矢
+
+  - WB + 空中WB .dir([4:30])
+
+  - _Korok::K11:
+      comment: 山頂
+
+  - _wb::speed<0:30>
+
+  - _Korok::K05:
+      comment: バレットタイム有効
+
+  - _Map%::Warp<Beast::Medoh,8:00>:
+      color: "#00ffff"
+
+  - ビタロック装備
+
+  - チカラ料理を食べてメドーへ
+
+  - リーバルの猛り＋:
+      icon: medoh-ex
+      icon-priority: 1
+      counter: .user-defined-split()
+      comment: .fury(ウルボザの怒り１～３) / .link([参考動画]https://youtu.be/T4ALHtxoh7o?t=3233)
+      notes:
+        - 左奥の上昇気流からビタロバクダン矢4木の矢5、HSでスタン、中央空中3 or 4HSで第2
+        - 1胴体3HS、ウルボザ3ジャンプキャンセル
+
+  - ウルボザが余ったら使い切る
+
+  - 落ちる .dir([8:00])
+
+  - _Korok::T14:
+      comment: バクダン矢
+
+  - _npc<ナン>:
+      coord: [-3633.80, 352.95, -1792.05]
+      comment: 歌ってる赤いリト族
+
+  - 滑空 .dir([8:00])
+
+  - _npc<ハミラ>:
+      coord: [-3668.51, 321.49, -1769.96]
+      comment: キールを探して
+
+  - _Shrine::AkhVaquot
+
+  - _wb::square<3:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::T15:
+      comment: 柱の上
+
+  - _wb::square<1:30>:
+      comment: 上を向いてラグ回避、飛んだら丸起爆
+
+  - _npc<コッツ>:
+      coord: [-3488.88, 258.52, -1850.25]
+      comment: マックスサーモン
+
+  - _wb::hight<8:00>
+
+  - _material<ヒンヤリヤンマ,1>:
+      coord: [-3591.41, 319.37, -1804.93]
+
+  - _npc<ベラ>:
+      coord: [-3588.75,-1798.375]
+      comment: リトの詩の謎
+
+  - 落ちる .dir([1:00])
+
+  - _cook<サーモンムニエル>:
+      icon-map: null
+      comment: 小麦、バター、マックスサーモン
+
+  - _npc<ゲンコ>:
+      coord: [-3586,-1805.375]
+      comment: サーモンムニエルを渡す
+
+  - 落ちる .dir([10:30])
+
+  - _npc<ペーダ>:
+      coord: [-3600.50, 287.60, -1814.47]
+      comment: イチカラ村
+
+  - 走って宿屋へ
+
+  - _npc<ジョウゴ>:
+      coord: [-3605.16, 289.12, -1852.43]
+      comment: 2回話して火打ち石を渡す
+
+  - 走ってよろず屋へ
+
+  - _npc<グリグリ>:
+      coord: [-3637.58, 289.95, -1815.48]
+
+  - 走って宿屋の前でリーバル:
+      comment: .gale(リーバルの猛り１)
+
+  - _npc<ジュノー>:
+      coord: [-3616.25,-1829.375]
+      comment: 2回話して焼きリンゴを渡す
+
+  - _npc<モモ>:
+      coord: [-3632,-1833]
+      comment: 1段下、武器で驚かせる
+
+  - _wb::hight<9:30>
+
+  - _Korok::T10
+
+  - _wb<8:00>
+
+  - _Korok::T13
+
+  - _run<3:30>
+
+  - 台座を起動:
+      icon: imp.
+      coord: [-3986.3125,-1737.886004]
+      comment: 4 - 5 - 3 - 1 - 2 (1個飛ばし)
+      notes: 中心より少し「1」寄りで、カメラを右に回しながら送風、持っていない場合武器を外し紫と話してコログのうちわをもらう
+
+  - _Shrine::VooLota
+
+  - _wb::speed<2:30>
+
+  - _Korok::T17
+
+  - WB .dir([12:00]) + WB .dir([1:00])
+
+  - _Location::HebraTrailheadLodge
+
+  - WB .dir([5:00]) + 滑空 .dir([3:00])
+
+  - _Korok::T05:
+      comment: 崖の石
+
+  - _wb<5:00>
+
+  - _Korok::T11:
+      comment: 巨木
+
+  - _run<7:30>
+
+  - _npc<ギザン>:
+      coord: [-3308.27, 227.83, -1803.34]
+      comment: 2回話す (ブリザー谷のガチロック)
+
+  - _run<3:30>
+
+  - _npc<レス>:
+      coord: [-3267.07, 224.60, -1773.77]
+      comment: 2回話してゴロンの香辛粉を渡す
+      presets: _Discover<リトの馬宿>
+
+  - _wb::hight<6:30>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::T21:
+      comment: バクダン矢
+
+  - _wb::hight<3:30>
+
+  - _Korok::T22:
+      comment: バクダン矢
+
+  - .dir([7:30])の岩からWBS .dir([5:30])
+
+  - _Korok::T25:
+      comment: 崖際
+
+  - WBH .dir([3:00]) + 空中WB .dir([2:00])
+
+  - _Korok::R05
+
+  - _run<6:00>
+
+  - _Location::FootraceCheck-In
+
+  - _Sit::Noon
+
+  - WBH + 空中WB .dir([6:00])
+
+  - _Korok::R13:
+      comment: 滝の上
+
+  - _wb::hight<6:30>:
+      comment: 飛んだら四角起爆
+
+  - _Korok::R17:
+      comment: 丘の上
+
+  - _wb<4:30>:
+      comment: キノコ木に着地する
+
+  - _Boss::Hinox::Blue:
+      icon-map: null
+      movements:
+        - to: [-2441,-396.680251]
+        - push
+        - to: [-2370.05, 261.70, -419.59]
+          color: white
+          icon: hinox-blue
+        - pop
+
+  - _Korok::R22::Away<white>:
+      comment: shoot .dir([12:00])
+
+  - _Korok::R31::Away<white>:
+      comment: shoot .dir([4:00])
+
+  - _wb::hight<6:00>
+
+  - _Korok::R30
+
+  - _wb<10:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::R21
+
+  - 氷を作ってWBH .dir([9:30])
+
+  - _Shrine::ShaeLoya:
+      comment: エレベータ左からWB
+
+  - _run<11:30>
+
+  - _npc<ゴーグ>:
+      coord: [-2954.5,-482.7]
+      comment: 絶壁の文様
+
+  - _npc<トリュー>:
+      coord: [-2916.00, 274.73, -561.00]
+      comment: 2回話す
+      presets: _Discover<タバンタ大橋馬宿>
+
+  - _run<9:30>
+
+  - _Korok::T34:
+      comment: 橋の下, 横にずれてからWB
+      presets: _Discover<タバンタ大橋>
+
+  - _wb<7:00>
+
+  - _Korok::R28:
+      comment: バクダン矢2
+
+  - _wb::hight<3:00>
+
+  - _Korok::R29:
+      comment: 岩の間
+
+  - .dir([2:00])の坂からWB .dir([11:30]):
+      coord: [-3183.8125,-348.409398]
+
+  - _Korok::R20
+
+  - _wb::speed<0:30>
+
+  - _Location::TanagarCanyonCourse
+
+  - _Korok::R12
+
+  - WB + 空中WB .dir([1:00])
+
+  - _Shrine::DunbaTaag:
+      comment: 走ってWB .dir([11:00])
+
+  - 祠の後ろの坂からWBH .dir([5:30])
+
+  - _Korok::H73
+
+  - _wb<4:00>
+
+  - _Korok::R04
+

@@ -1,0 +1,568 @@
+- オルディン / アッカレ:
+  - _Map%::Warp<Beast::Ruta,8:00>:
+      color: "#00ffff"
+
+  - アイスメーカー装備
+
+  - チカラ料理を食べてルッタへ
+
+  - ミファーの祈り＋:
+      icon: ruta-ex
+      icon-priority: 1
+      counter: .user-defined-split()
+      comment: .fury(ウルボザの怒り１～３) / .link([参考動画]https://youtu.be/T4ALHtxoh7o?t=7043)
+      notes:
+        - ラッシュ&ウルボザで第2へ
+        - 氷を作って弓3でスタン、ウルボザジャンプキャンセル、ウルボザ槍
+
+  - ウルボザが余ったら使い切る
+
+  - リーバルの猛り + 空中WB .dir([11:00]):
+      comment: .gale(リーバルの猛り３)
+
+  - _Korok::Z15
+
+  - _wb::speed<8:30>
+
+  - _Korok::Z14:
+      comment: 木の先端
+
+  - _wb<7:00>
+
+  - _TowerMap%::Lanayru
+
+  - _wb::square<1:30>
+
+  - _Location::InogoBridge
+
+  - _wb<10:00>
+
+  - _Shrine::SohKofi
+
+  - _wb::hight<9:30>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::Z13
+
+  - _wb<2:00>
+
+  - _Korok::E45
+
+  - WBH .dir([0:30]) + 空中WB .dir([12:00]):
+      comment: 1回目は飛んだら四角起爆
+
+  - _Shrine::TahMuhl:
+      comment: バクダン矢で木箱を壊す
+
+  - WBH .dir([3:30]) + 空中WB .dir([2:30])
+
+  - _Korok::E44:
+      comment: 岩の隙間
+
+  - _wb<0:30>:
+      comment: 上を向いてラグ回避
+
+  - _Shrine::MoaKeet:
+      notes: 左に走ってディレイなしWB、パラセール連打
+
+  - _wb::square<8:00>
+
+  - _npc<サンフ>:
+      coord: [2620.40, 253.87, -1144.95]
+      comment: 馬宿の風景画
+      presets: _Discover<山麓の馬宿>
+
+  - _wb<10:00>
+
+  - _Korok::E42:
+      comment: 崖の下の石
+
+  - _Korok::E41::Away<white>:
+      comment: .lime(E42)から撃つ
+
+  - 滑空 .dir([12:00])
+
+  - _Location::MawofDeathMountain
+
+  - _wb::midair<0:30>
+
+  - _Korok::E38
+
+  - _wb<5:30>
+
+  - _Korok::E40:
+      comment: バクダン矢
+
+  - _wb<8:00>
+
+  - _Korok::E43:
+      comment: バクダン矢
+
+  - 盾サーフィン .dir([11:00])
+
+  - _Korok::E37
+
+  - _wb::speed<8:30>
+
+  - _Korok::E36
+
+  - _Map%::Warp<Tower::Akkala,2:30>
+
+  - 滑空 .dir([6:00])
+
+  - _Korok::A42:
+      comment: 大砲の近く
+
+  - 落ちる .dir([5:00])
+
+  - _Korok::A43
+
+  - _wb<4:30>
+
+  - _Korok::A46:
+      comment: バクダン矢
+      notes: 撃ったら古代矢装備
+
+  - _wb::speed<9:30>
+
+  - _Korok::A45
+
+  - 盾サーフィン .dir([0:30])
+
+  - _Location::AkkalaBridgeRuins:
+      coord: [3126.0625,-1415.431578]
+
+  - _wb<11:00>
+
+  - _Shrine::ZeKasho:
+      notes: 端まで走ってWB [1:00]、ディレイで角度をつける
+
+  - _wb::square<2:30>:
+      comment: 上を向いてラグ回避
+      presets: _Discover<ミナッカレ馬宿>
+
+  - _npc<姉>:
+      coord: [3133.57, 306.78, -1693.04]
+      comment: 必要なら昼にする
+      notes: ヨロイソウを渡し「旅の途中で」を選ぶ
+
+  - _npc<姉妹と話す>:
+      icon-map: null
+      comment: 妹 → 姉 → 妹 → 姉
+      notes: 最後に姉と話すときは武器で驚かせると微短縮
+
+  - _Map%::Warp<Beast::Rudania,11:00>
+
+  - 光輪をくぐる:
+      icon: imp.
+      movements:
+        - to: [2543.10, 979.30, -2494.70]
+        - to: [2594.57, 990.90, -2517.64]
+        - to: [2611.60, 1002.56, -2529.00]
+        - to: [2639.90, 957.70, -2570.60]
+        - to: [2672.09, 941.92, -2556.85]
+        - to: [2699.90, 888.29, -2548.53]
+        - to: [2734.80, 776.70, -2529.20]
+        - to: [2798.04, 708.56, -2524.03]
+        - to: [2891.98, 668.27, -2464.20]
+
+  - _Shrine::SharoLun:
+      notes: エレベータ左からWBH [9:30]、段差からBLSS
+
+  - _wb::square<4:00>
+
+  - _Location::ShadowHamletRuins
+
+  - WBH .dir([2:30]) + 空中WB .dir([0:30])
+
+  - _Korok::E12
+
+  - _wb<5:00>
+
+  - _Korok::A20
+
+  - _Map%::Warp<Shrine::ShaeMosah,9:00>:
+      color: "#ff0000"
+
+  - _wb<1:30>
+
+  - _Korok::E10
+
+  - WBH + 空中WB .dir([2:30]):
+      comment: 両方飛んだら四角起爆
+
+  - _Korok::E11
+
+  - _wb<1:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::E09:
+      comment: 曲がった岩の柱の上
+
+  - _wb<2:00>
+
+  - _Korok::E06:
+      comment: バクダン
+
+  - WB + 空中WB .dir([8:00])
+
+  - _Boss::Talus::Igneo:
+      coord: [2146.50, 535.83, -3011.50]
+      comment: 氷の矢 火打ち石
+
+  - 北東に走る:
+      coord: [2181.75,-3037.875]
+
+  - _wb::speed<11:30>
+
+  - _Boss::Talus::Igneo::Titan:
+      coord: [2160.11, 500.65, -3190.37]
+      comment: 氷の矢 & 古代矢 2
+
+  - _Shrine::KamiaOmuna:
+      comment: エレベータ右からWB
+
+  - _wb::speed<11:30>
+
+  - _Korok::E02
+
+  - _snap<オルディンの大化石>:
+      comment: ズームは最大引きでOK
+      icon-map: null
+      movements:
+        - push
+        - to: [1517.38, 209.04, -3703.94]
+          color: white
+          icon: snap
+        - pop
+
+  - _wb<1:30>
+
+  - _Korok::E03:
+      comment: バクダン矢
+
+  - WBH .dir([3:00]) + 空中WB .dir([3:30]):
+      comment: 1回目は飛んだら四角起爆
+
+  - _Korok::E04:
+      comment: バクダン矢
+
+  - _wb<4:00>:
+      comment: 上昇気流に乗る
+
+  - _Korok::E05:
+      presets: _Discover<ド根性ガケ>
+
+  - ド根性崖登り - 赤ルピー .dir(5):
+      icon-doc: imp.
+      comment: 岩からWBH .dir([3:00]) + 空中WB .dir([9:00])
+      notes: パラセール連打で開いたらすぐ方向転換、四角起爆して回復を待ち空中WB
+
+  - _Shrine::GoraeTorr
+
+  - _Sit::Night
+
+  - _wb<2:00>
+
+  - _Boss::Hinox::Black:
+      coord: [2917.42, 343.68, -3561.40]
+
+  - _wb::midair<2:00>
+
+  - _Korok::A01
+
+  - _wb<5:00>
+
+  - _snap<キルトン>:
+      coord: [3244.60, 82.63, -3448.81]
+      comment: 取り忘れたら「嫌い」を選択
+      notes: 正面で密着し、頭を中心に写真を撮る
+
+  - _npc<キルトン>
+
+  - _wb<7:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::A05:
+      comment: .gale(リーバルの猛り３)
+
+  - _wb::hight<6:00>
+
+  - _Korok::A10:
+      comment: バクダン矢
+
+  - _wb::hight<3:00>:
+      comment: 上を向いてラグ回避
+
+  - _snap<ルミー>:
+      coord: [3339.71, 163.93, -3080.99]
+      notes: 撮れなかった場合、カカリコ村で撮る
+
+  - _Korok::A11
+
+  - _wb::hight<2:30>:
+      comment: 上を向いてラグ回避
+      coord: [3493.4375,-3103.8125]
+
+  - _Korok::A12::Away<white>:
+      comment: 岩の柱の下
+
+  - _wb::midair<12:00>
+
+  - _Korok::A06
+
+  - _Boss::Hinox::Black:
+      icon-map: null
+      comment: 崖の下
+      movements:
+        - push
+        - to: [3489.38, 179.10, -3335.79]
+          color: white
+          icon: hinox-black
+        - pop
+
+  - _wb<10:00>
+
+  - _Shrine::ZunaKai
+
+  - 北東の空を見る:
+      icon-doc: imp.
+      comment: 流星を出現させる
+      notes: 炎運びで雨になりそうな場合、流星を出現させてから昼にする
+
+  - _wb::hight<0:30>
+
+  - _Korok::A02:
+      comment: 石は魔物拠点の南西
+      notes: 光の柱が出るまで流星をカメラに入れておく
+
+  - _wb::hight<3:00>
+
+  - _Korok::A03:
+      comment: バクダン矢
+
+  - _wb::hight<3:30>
+
+  - _chest::special<サルベージャーボディ>:
+      coord: [3636.00, 302.00, -3520.00]
+
+  - _wb<4:00>
+
+  - _Korok::A04
+
+  - _wb<5:00>
+
+  - _Korok::A13:
+      comment: バクダン矢
+      notes: 必要ならライネルを倒してヒヅメ
+
+  - _run<1:00>:
+      coord: [4005.8125,-3201.5625]
+
+  - _Korok::A07:
+      comment: ビタロ赤色、穴の少し左を狙う
+      notes: 一発で入らなかった場合、大剣2回→解除を繰り返して近づけ、最後はアイスロッドなどで調整 必要なら記憶を見てビタロックのクールタイムをリセット
+
+  - WB + 空中WB .dir([4:00])
+
+  - _weapon<武器持ちバグ - 青い炎>:
+      coord: [4151.8125,-3171.875]
+
+  - _wb::speed<3:00>
+
+  - _Korok::A16:
+      comment: 古代研究所のてっぺん
+      presets: _Discover<アッカレ古代研究所>
+
+  - 松明を持って降り、青い炎を灯す
+
+  - _npc<ロベリー>:
+      coord: [4514.28, 352.96, -3158.73]
+      comment: 選択肢 2 - 1 - 2
+
+  - _weapon<古代兵装・剣>:
+      icon-map: null
+      comment: 買う
+
+  - _npc<ジェリン>:
+      icon-map: null
+      comment: 選択肢 1 - 1
+
+  - _run<9:30>
+
+  - _Korok::A15:
+      comment: ガーディアンの近く
+
+  - _wb::hight<8:30>
+
+  - _Korok::A14
+
+  - _wb::super<1:00>:
+      coord: [4629.6875,-3687.625]
+      comment: 松明を投げ捨てる
+
+  - _Shrine::TuKaloh:
+      presets: _Discover<ローメイ島>
+
+  - 地下に降りる
+
+  - _chest::special<ワープマーカー>:
+      coord: [4655.00, 155.50, -3560.02]
+
+  - skewを取って壁抜け
+
+  - もう一度壁抜け、ラグドール解除
+
+  - _wb<7:00>:
+      comment: ローメイ島近くの浅瀬に氷を作る
+
+  - _Korok::A08:
+      comment: バクダン矢
+
+  - _wb::speed<3:00>
+
+  - _Korok::A09
+
+  - _wb<7:00>
+
+  - _Korok::A17
+
+  - _wb<7:00>:
+      comment: 氷を作ってWB
+
+  - _Korok::A24
+
+  - WBH .dir([6:30]) + 空中WB .dir([7:30]):
+      comment: 氷を作ってWBH
+
+  - _Korok::A29:
+      comment: バクダン矢
+
+  - _wb::hight<9:00>
+
+  - _Korok::A28:
+      comment: レースは飛んだら四角起爆
+
+  - _wb<1:30>
+
+  - _Korok::A23
+
+  - _wb::hight<9:00>:
+      comment: 上を向いてラグ回避
+
+  - _Shrine::KatosaAug:
+      comment: 正面に四角先WB
+
+  - _Location::EastAkkalaStable
+
+  - _npc<兵士>:
+      icon-map: null
+      comment: キルトンの写真を見せる
+      notes: 失敗していた場合、メダルをもらう時に写真を撮る
+
+  - _npc<鍋のそばの女性>:
+      icon-map: null
+      comment: 「このあたりについて」を尋ねる
+
+  - _Sit::Night
+
+  - _wb<10:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::A19
+
+  - 盾サーフィン .dir([7:00])
+
+  - _Korok::A22:
+      comment: バクダン
+
+  - _wb<10:00>
+
+  - _Korok::A18:
+      comment: バクダン矢
+      notes: ある程度高度を下げてドングリを出現させる
+
+  - WBH / 空中WB .dir([6:00])
+
+  - _Korok::A21:
+      comment: 力の泉の近く
+
+  - _Memory::SpringofPower:
+      presets: _Discover<力の泉>
+
+  - オルドラのウロコを供える:
+      icon-doc: imp.
+
+  - _Shrine::TutsuwaNima:
+      comment: ビタロック+古代矢OGEB2HS(極位)
+
+  - _wb::hight<6:00>
+
+  - _Korok::A26
+
+  - _wb::hight<3:30>
+
+  - _Korok::A27
+
+  - _wb<4:00>
+
+  - _Boss::Hinox::Stal:
+      icon-map: null
+      movements:
+        - to: [4058,-2228.4375]
+        - push
+        - to: [4146.69, 130.35, -2225.24]
+          color: white
+          icon: stalnox
+        - pop
+
+  - 空中WBs .dir([6:30]):
+      comment: イチカラ村へ
+
+  - _npc<エノキダ>:
+      coord: [3981.65, 233.41, -1599.11]
+
+  - _wb<4:00>
+
+  - _Korok::A44:
+      comment: ゴール近くにバクダン矢で上昇気流
+
+  - _run<1:30>
+
+  - _Korok::A35:
+      comment: 盾サーフィン
+
+  - 祠の石碑を読む:
+      icon: imp.
+      coord: [4626.25, 131.11, -1829.19]
+
+  - _run<5:00>
+
+  - _Korok::A36
+
+  - 珠を台座まで運ぶ:
+      icon: imp.
+      coord: [4541.3125,-2157.008483]
+
+  - _Shrine::RitaagZumo
+
+  - _run<6:00>
+
+  - _Korok::A33:
+      comment: バクダン矢
+      notes: 撃ったら炎の矢装備
+
+  - _Map%::Warp<Beast::Rudania,9:00>
+
+  - ビタロック装備
+
+  - チカラ料理を食べ、ルーダニアへ
+
+  - ダルケルの護り＋:
+      icon: rudania-ex
+      icon-priority: 1
+      counter: .user-defined-split()
+      comment: .fury(ウルボザの怒り１～３) / .link([参考動画]https://youtu.be/T4ALHtxoh7o?t=8749)
+      notes: 1, 2ともにウルボザでスタン、ビタロックタメ
+
+  - ウルボザが余ったら使い切る
