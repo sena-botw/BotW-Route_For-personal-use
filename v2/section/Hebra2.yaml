@@ -46,8 +46,7 @@
 
   - _Location::SherfinsSecretHotSpring
 
-  - リーバルの猛り + 空中WB .dir([0:30]):
-      comment: .gale(リーバルの猛り２)
+  - _wb::hight<0:30>
 
   - _Korok::H07
 

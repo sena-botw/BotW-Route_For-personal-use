@@ -1,8 +1,6 @@
 - Route Info(.link([GitHub]https://github.com/sena-botw/BotW-Route_For-personal-use/tree/160EarlyBallad)) / Presets Info(.link([GitHub]https://github.com/sena-botw/Personal-Celer-Presets/tree/main))
 
 
-# 始める前に
-- use: ./section/BeforeStarting.yaml
 
 # はじまりの台地
 - use: ./section/GreatPlateau.yaml

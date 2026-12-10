@@ -343,8 +343,8 @@
       notes: ビタロック + 古代矢OGEB(中位)
       split-name: ".var(counter-korok). ナミカ・オズ - アクス+, 氷雪の槍"
 
-  - _wb::hight<9:00>:
-      comment: 飛んだら四角起爆
+  - リーバルの猛り + 滑空 .dir([9:00]):
+      comment: .gale(リーバルの猛り２)
 
   - _Korok::C09:
       comment: 木の先端
@@ -482,12 +482,7 @@
   - _Korok::C15:
       comment: 氷を作ってから飛び込む
 
-  - _wb<11:30>
-
-  - _shield<さびた盾>:
-      coord: [-629.69, 121.91, -793.64]
-
-  - _run<9:30>
+  - _wb<11:00>
 
   - _chest::special<チンクルの服>:
       coord: [-681.15, 119.72, -813.12]
@@ -497,7 +492,7 @@
   - _run<12:00>
 
   - _Korok::C08:
-      comment: 盾を回収する
+      comment: 盾はそのまま捨ててよい
 
   - _run<12:00>
 

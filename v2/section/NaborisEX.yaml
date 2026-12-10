@@ -45,8 +45,9 @@
       coord: [-1805.1875,3346]
       comment: 迷路の外壁に行く
 
-  - WBH + 空中WBs .dir([3:30]):
-      comment: 最後は飛んだら四角起爆
+  - リーバルの猛り + 空中WBs .dir([3:30]):
+      comment: .gale(リーバルの猛り３)
+      notes: 最後は飛んだら四角起爆
 
   - _Korok::W54:
       comment: 崖際

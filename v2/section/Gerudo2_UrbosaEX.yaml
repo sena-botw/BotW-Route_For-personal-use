@@ -400,7 +400,7 @@
   - 宝珠を大穴へ投げる:
       icon: imp.
       comment: .gale(リーバルの猛り３)
-      coord: [-3431,1332.819140308191]
+      coord: [-3431,1332.82]
 
   - _Shrine::KihiroMoh:
       notes: エレベーター右から右にずらして四角先WB

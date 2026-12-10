@@ -204,7 +204,8 @@
   - _Korok::E06:
       comment: バクダン
 
-  - WB + 空中WB .dir([8:00])
+  - リーバルの猛り + 空中WB .dir([8:00]):
+      comment: .gale(リーバルの猛り１)
 
   - _Boss::Talus::Igneo:
       coord: [2146.50, 535.83, -3011.50]
@@ -241,8 +242,8 @@
   - _Korok::E03:
       comment: バクダン矢
 
-  - WBH .dir([3:00]) + 空中WB .dir([3:30]):
-      comment: 1回目は飛んだら四角起爆
+  - リーバルの猛り + 空中WB .dir([3:30]):
+      comment: .gale(リーバルの猛り２)
 
   - _Korok::E04:
       comment: バクダン矢
