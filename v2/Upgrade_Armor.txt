@@ -1,0 +1,13 @@
+get snowquillheaddress gerudoveil gerudotop gerudosirwal snowboots zoraarmor flamebreakerarmor majorasmask tingleshood korokmask royalguardcap royalguarduniform phantomarmor
+sell snowboots
+untalk
+get sandboots snowboots rubycirclet thunderhelm salvagertrousers salvagerheadwear islandlobstershirt phantomhelmet phantomgreaves ravioshood phantomganonarmor zantshelmet rubberhelm phantomganongreaves phantomganonskull tinglestights tinglesshirt midnashelmet zorahelm zoragreaves salvagervest championstunic capofthewild tunicofthewild trousersofthewild
+
+# 装備強化
+!remove zorahelm get zorahelm[star:1]
+!remove zoragreaves get zoragreaves[star:1]
+!remove zoraarmor get zoraarmor[star:1]
+!remove championstunic get championstunic[star:1]
+!remove capofthewild get capofthewild[star:1]
+!remove tunicofthewild get tunicofthewild[star:1]
+!remove trousersofthewild get trousersofthewild[star:1]
