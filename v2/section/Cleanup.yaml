@@ -35,7 +35,7 @@
       comment: マモノエキス1, マモノの手綱 / くら
 
   - メダルを全てもらう:
-      icon: imp.
+      icon-doc: imp.
       comment: .link([イワロック/ヒノックスの場所]https://objmap.zeldamods.org/#/map/z3,0,0?q=%28talus%20OR%20enemy_giant_bone%20OR%20hinox%29%20NOT%20titan)
       notes: 討伐漏れがあった場合、倒しに行ってからダ・キキー(ゾーラの里の西)にワープ
 
@@ -123,6 +123,12 @@
 
   - ''
 
+  - ''
+
+  - ''
+
+  - ''
+
   - '--------------------------------------'
 
   - '- 100%の確認(以下のものを映す) -'
@@ -141,6 +147,12 @@
       notes: 'Map%内訳: コログ.var(counter-korok)/900, 地名.var(counter-location)/165, 祠.var(counter-shrine)/120, DLC祠.var(counter-dlc-shrine)/16, 塔.var(counter-tower)/15, 神獣潜入.var(counter-divine-beast-enter)/4, 神獣解放.var(counter-divine-beast-done)/4, 厄災ガノン.var(counter-calamity-ganon)/1, 魔獣ガノン.var(counter-dark-beast-ganon)/1, 導師ミィズ・キョシア.var(counter-mazkoshia)/1'
 
   - '--------------------------------------'
+
+  - ''
+
+  - ''
+
+  - ''
 
   - ''
 

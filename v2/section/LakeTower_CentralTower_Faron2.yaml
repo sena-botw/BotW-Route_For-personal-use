@@ -1,6 +1,7 @@
 - "湖 - 平原の塔 / フィローネ 2":
   - _Map%::Warp<Shrine::KuhTakkar,6:30>:
       color: "#00ffff"
+      counter: .counter-warp()
 
   - _wb::hight<6:00>:
       comment: 祠の端末からWB

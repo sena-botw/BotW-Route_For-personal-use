@@ -386,6 +386,7 @@
   - _Warp::Shrine::ShaeMosah<5:30>:
       color: "#bbbbff"
       icon-map: null
+      counter: .counter-warp()
 
   - _wb::square<7:00>:
       comment: 上を向いてラグ回避、飛んだら丸起爆

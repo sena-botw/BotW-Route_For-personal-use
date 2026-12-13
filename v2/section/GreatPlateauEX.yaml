@@ -1,6 +1,7 @@
 - 一撃の試練:
   - _Warp::SOR<7:00>:
       color: "#ffff00"
+      counter: .counter-warp()
 
   - _run<7:00>
 

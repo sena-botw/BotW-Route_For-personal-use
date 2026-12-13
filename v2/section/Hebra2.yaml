@@ -1,6 +1,7 @@
 - ヘブラ 2:
   - _Map%::Warp<Shrine::ShadaNaw,11:00>:
       color: "#ff0000"
+      counter: .counter-warp()
 
   - _wb::speed<10:00>
 

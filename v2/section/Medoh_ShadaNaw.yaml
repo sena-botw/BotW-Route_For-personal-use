@@ -1,6 +1,7 @@
 - メドー / シャダ・アダ:
   - _Warp::Shrine::MoggLatan<8:30>:
       color: "#4a86e8"
+      counter: .counter-warp()
   
   - BLSS .dir([10:30]):
       notes: 西の木から離陸

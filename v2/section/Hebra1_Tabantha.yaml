@@ -163,6 +163,7 @@
 
   - _Map%::Warp<Shrine::ShadaNaw,0:30>:
       color: "#ffff00"
+      counter: .counter-warp()
 
   - WB .dir([5:00]) + 空中WB .dir([3:00]) + 空中WB .dir([6:00]):
       banner: true
@@ -315,6 +316,7 @@
 
   - _Map%::Warp<Beast::Medoh,8:00>:
       color: "#00ffff"
+      counter: .counter-warp()
 
   - ビタロック装備
 

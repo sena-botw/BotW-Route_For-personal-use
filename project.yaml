@@ -1,3 +1,4 @@
 entry-points:
   v1: /v1/project.yaml
   v2: /v2/project.yaml
+  100EX160: /HundoEX160/project.yaml

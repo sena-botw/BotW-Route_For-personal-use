@@ -106,7 +106,8 @@
 
   - _Korok::E36
 
-  - _Map%::Warp<Tower::Akkala,2:30>
+  - _Map%::Warp<Tower::Akkala,2:30>:
+      counter: .counter-warp()
 
   - 滑空 .dir([6:00])
 
@@ -183,6 +184,7 @@
 
   - _Map%::Warp<Shrine::ShaeMosah,9:00>:
       color: "#ff0000"
+      counter: .counter-warp()
 
   - _wb<1:30>
 

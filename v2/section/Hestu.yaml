@@ -1,6 +1,7 @@
 - ボックリン:
   - _Warp::Shrine::TalohNaeg<12:00>:
       color: "#ffff00"
+      counter: .counter-warp()
 
   - _wb::square<5:00>
 

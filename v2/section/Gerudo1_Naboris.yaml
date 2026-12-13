@@ -1,6 +1,7 @@
 - ゲルド 1 / ナボリス:
   - _Warp::Shrine::MoggLatan<5:30>:
       color: "#bbbbff"
+      counter: .counter-warp()
   
   - WB Super + 空中WB .dir([6:30])
 

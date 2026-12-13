@@ -1,0 +1,73 @@
+- a
+
+# 始まりの台地
+- use: ./section/GreatPlateau.yaml
+
+# 増殖素材回収 / IST
+- use: ./section/MaterialGathering_IST.yaml
+
+# ハテノ村 1 / フィローネ 1
+- use: ./section/Hateno1_Faron1.yaml
+
+# ボックリン
+- use: ./section/Hestu.yaml
+
+# メドー / シャダ・アダ
+- use: ./section/Medoh_ShadaNaw.yaml
+
+# ゲルド 1 / ナボリス
+- use: ./section/Gerudo1_Naboris.yaml
+
+# ネルドラ / ルッタ
+- use: ./section/Naydra_Ruta.yaml
+
+# ゴロンシティ / ルーダニア
+- use: ./section/GoronCity_Rudania.yaml
+
+# 一撃の試練
+- use: ./section/GreatPlateauEX.yaml
+
+# ハイラル城 / 赤い月
+- use: ./section/Castle_BloodMoon.yaml
+
+# アッカレ古代研究所
+- use: ./section/AkkalaAncientTechlab.yaml
+
+# ナボリスの石碑
+- use: ./section/NaborisEX.yaml
+
+# ヘブラ 1
+- use: ./section/Hebra1.yaml
+
+# 迷いの森
+- use: ./section/LostWoods.yaml
+
+# ゲルド 2
+- use: ./section/Gerudo2.yaml
+
+# 湖 - 平原の塔 / フィローネ 2
+- use: ./section/LakeTower_CentralTower_Faron2.yaml
+
+# 手紙 / 中央ハイラル / サトリ山
+- use: ./section/Letter_CentralHyrule_SatoriMountain.yaml
+
+# ウルボザの怒り＋
+- use: ./section/UrbosaEX.yaml
+
+# ヘブラ 2 / タバンタ
+- use: ./section/Hebra2_Tabantha.yaml
+
+# ラネール / ゾーラの里
+- use: ./section/Lanayru_Zora.yaml
+
+# オルディン / アッカレ
+- use: ./section/Eldin_Akkala.yaml
+
+# カカリコ村 / ハテノ村 2
+- use: ./section/Kakariko_Hateno2.yaml
+
+# 忘れ去られた神殿
+- use: ./section/ForgottenTemple.yaml
+
+# 100% Cleanup
+- use: ./section/Cleanup.yaml
