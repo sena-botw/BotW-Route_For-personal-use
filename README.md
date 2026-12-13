@@ -6,7 +6,7 @@ This route has been designed to match my skill level, so please do not make any 
 You can access Celer by clicking the links under each heading
 
 ### 100%EX(1.6.0)
-[Celer](https://celer.pistonite.org/view/sena-botw/BotW-Route_For-personal-use/HundoEX160)
+[Celer](https://celer.pistonite.org/view/sena-botw/BotW-Route_For-personal-use/100EX160)
 
 #### Early Ballad
 A route to upgrade Gale/Fury to Gale+/Fury+ early on<br>
