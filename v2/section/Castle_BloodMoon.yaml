@@ -1,0 +1,399 @@
+- ハイラル城 / 赤い月:
+  - WB + 空中WBs .dir([7:00]):
+      color: "#ff33ff"
+
+  - _Korok::X05:
+      comment: .dir(OGEB装備)
+
+  - 右ジャンプで落ちて、風船を射る
+
+  - _Korok::X06
+
+  - 落ちる .dir([6:00])
+
+  - _Korok::X10
+
+  - _wb::square<9:00>
+
+  - _Korok::X07:
+      comment: ゼルダの研究室の先端
+
+  - _wb<2:00>
+
+  - _chest::special<近衛兵の帽子>:
+      coord: [-253.98, 336.07, -1080.48]
+      comment: 本丸2階
+      presets: _Discover<本丸>
+
+  - 手動セーブ:
+      icon-doc: imp.
+
+  - ビタロック装備
+
+  - 窓の割れ目から本丸に入る
+
+  - _Boss::CalamityGanon:
+      comment: .fury(ウルボザの怒り)
+      notes: OGEB古代矢2, ウルボザ, 古代矢
+
+  - _Boss::DarkBeastGanon:
+      icon-map: null
+      comment: OGEB古代矢で進行
+
+  - ロード - ★付きデータ:
+      icon-doc: load
+      movements:
+        - to: [-253.98, 336.07, -1080.48]
+          warp: true
+
+  - 落ちる .dir([11:30])
+
+  - _Korok::X03:
+      comment: バクダン矢
+
+  - 滑空 .dir([2:30])
+
+  - _chest::special<ネルドラのウロコ>:
+      coord: [-182.29, 235.23, -1169.52]
+      comment: 板の下
+
+  - 落ちる .dir([3:30])
+
+  - _Korok::X02
+
+  - 走る 落ちる .dir([11:00])
+
+  - _chest::special<オルドラのウロコ>:
+      coord: [-196.46, 153.20, -1218.59]
+      comment: 岩の裏 バクダン矢
+
+  - _wb<1:00>
+
+  - _Korok::K30:
+      comment: 崖際
+
+  - _wb::speed<6:00>
+
+  - _Korok::X11:
+      comment: 盾サーフィンで氷まで行く
+      presets: _Discover<東坑道>
+
+  - _Boss::Talus::Rare:
+      coord: [-136.65, 127.21, -956.26]
+      comment: .fury(ウルボザの怒り１～３)
+      notes: 足りない場合、火打ち石を拾う(~11)
+
+  - 上昇気流で上へ
+
+  - _chest::special<フロドラの牙のかけら>:
+      coord: [-133.07, 170.48, -950.46]
+
+  - バクダン矢で対岸の目玉を撃つ
+
+  - _Location::Library
+
+  - _shield<近衛の盾>:
+      coord: [-175.05, 171.07, -1123.92]
+      presets: _Discover<王の書斎>
+
+  - .cyan(サス・コサ)に向かう
+
+  - バクダン矢で燭台に火をつける
+
+  - _Shrine::SaasKosah:
+      comment: .b-yellow(アクス＋＋を拾う)
+      notes: ビタロック+OGEB古代矢2HS(極位)
+      split-name: ".var(counter-korok). サス・コサ - アクス＋＋"
+
+  - _Sit::Night:
+      comment: '条件: 赤い月に間に合わない場合'
+      notes: 1amまでに赤い月の台座に着けない場合、もう少し後で夜にする (ただしハイラル城内で12amを迎える)
+
+  - _Location::Docks
+
+  - BLSSで外に
+
+  - _Korok::X01:
+      comment: 崖際
+
+  - _wb<8:00>:
+      comment: 飛んだら四角起爆
+
+  - _Korok::X04:
+      comment: バレットタイム有効、バクダン矢
+
+  - WBH .dir([6:00]) + リーバルの猛り:
+      comment: .gale(リーバルの猛り１)
+
+  - _Location::PrincessZeldasStudy
+
+  - _Memory::HyruleCastle
+
+  - _snap<飛行型ガーディアン>:
+      icon-map: null
+
+  - 滑空 .dir([2:30])
+
+  - _Korok::X09:
+      comment: バルコニー
+
+  - _Location::PrincessZeldasRoom
+
+  - _wb<5:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::X14:
+      comment: バクダン矢
+
+  - _wb<8:00>:
+      comment: 上を向いてラグ回避
+
+  - _Korok::X17:
+      comment: 三の丸の先端
+
+  - 降りる .dir([8:00])
+
+  - _Location::FirstGatehouse:
+      comment: 窓際で「おりる」
+      notes: ライネルが出現したら古代矢で消す
+
+  - 滑空 .dir([6:00])
+
+  - _Korok::X18:
+      comment: 壁の上
+
+  - _wb::hight<3:30>
+
+  - _Korok::X23:
+      comment: バクダン矢
+      notes: 左を先に撃つ
+
+  - 落ちる .dir([9:00])
+
+  - _Location::ObservationRoom:
+      comment: 怨念につっこむ
+
+  - _Korok::X21
+
+  - _Korok::X22:
+      notes: 奥にある壁のてっぺんを狙う
+
+  - リーバルの猛り + 空中WB .dir([1:00]):
+      comment: .gale(リーバルの猛り２)
+
+  - _Korok::X16:
+      comment: 二の丸の先端
+
+  - 右にジャンプ
+
+  - _Location::SecondGatehouse:
+      comment: 北側の窓際で「おりる」
+      notes: ライネルが出現したら古代矢で消す
+
+  - _wb<2:00>:
+      comment: 飛んだら四角起爆
+
+  - _Korok::X12:
+      comment: 壁の上
+
+  - _wb::hight<6:30>:
+      comment: 上を向いてラグ回避, 食堂へ
+
+  - _material<ケモノ肉,1>:
+      coord: [-108.37, 210.59, -848.95]
+      comment: ゴーゴー料理を食べてロード促進
+      presets: _Discover<食堂>
+
+  - 中央の扉からまっすぐ進む
+
+  - _chest::special<近衛兵の服>:
+      coord: [-175.26, 211.33, -889.62]
+
+  - _Korok::X15:
+      comment: バクダン矢
+
+  - 西側の扉から食堂に戻る
+
+  - _material<極上ケモノ肉,1>:
+      coord: [-152.50, 210.39, -821.58]
+
+  - 食堂から外に出て滑空 .dir([8:00])
+
+  - _Korok::X20:
+      comment: バクダン矢
+
+  - _wb<7:00>
+
+  - _Korok::X24:
+      comment: 門の上
+
+  - 下へ滑空:
+      comment: 滑空しながら飛行型を倒すと安定
+
+  - _Korok::C16
+
+  - _Korok::X25
+
+  - _wb<5:30>
+
+  - _Korok::C33:
+      comment: 壁の上
+
+  - _wb<7:00>
+
+  - _Korok::C35:
+      comment: 柱の上
+
+  - _Memory::SacredGroundRuins:
+      presets: _Discover<式典城跡>
+
+  - _chest::special<ファントムの鎧>:
+      coord: [-245.80, 124.56, -86.58]
+
+  - _wb<7:00>:
+      coord: [-427.28, 135.84, 150.92]
+
+  - _Korok::C42::Away<white>:
+      comment: .lime(C43)の上からバクダン矢 .dir([9:30])
+
+  - _Korok::C43
+
+  - _wb::hight<9:00>:
+      coord: [-728.07, 154.70, 134.78]
+
+  - _Korok::C41::Away<white>
+
+  - _Korok::C40:
+      comment: 同じ森の中
+
+  - _wb<8:00>
+
+  - _Korok::C39:
+      comment: 旗の先端
+
+  - _wb<8:00>
+
+  - _Location::AncientTreeStump
+
+  - _Korok::C47:
+      comment: 氷を作ってから飛び込む
+
+  - _wb::speed<9:30>
+
+  - _Korok::C37
+
+  - _wb<7:00>:
+      comment: 飛んだら四角起爆
+
+  - _Korok::R58
+
+  - _wb<11:30>
+
+  - _Korok::R49
+
+  - _wb::hight<0:30>:
+      comment: 段差まで飛ぶ
+      coord: [-1455.875,7.9375]
+
+  - _Korok::R48::Away<white>:
+      comment: shoot .dir([7:30])
+
+  - _wb<11:00>:
+      comment: R40の板をバクダン矢でどかす
+      notes: 雨の場合はビタロック
+      coord: [-1590.04, 210.73, -229.13]
+
+  - _Boss::Hinox::Blue:
+      comment: shoot .dir([4:30])
+      icon-map: null
+      movements:
+        - push
+        - to: [-1534.88, 214.82, -171.59]
+          color: white
+          icon: hinox-blue
+        - pop
+
+  - _Korok::R40
+
+  - _wb<8:00>:
+      comment: 飛んだら四角起爆
+
+  - _Korok::R39
+
+  - _wb::hight<5:30>
+
+  - _Korok::R41
+
+  - 盾サーフィン .dir([7:00])
+
+  - _npc<カッシーワ>:
+      coord: [-1681.68, 214.50, 51.38]
+
+  - _run<7:30>
+
+  - _Location::JeddoBridge
+
+  - _wb::hight<9:00>:
+      comment: 飛んだら単射弓装備
+
+  - 二つの穴を単射弓で通す:
+      icon: imp.
+      coord: [-1855.25,76.25]
+      comment: 終わったらOGEB装備
+
+  - _Shrine::SheemDagoze:
+      notes: 左ステップジャンプから右にラグドールブースト
+
+  - _wb::hight<0:30>
+
+  - _Korok::R38
+
+  - _wb<7:00>
+
+  - _Korok::R47:
+      comment: バレットタイム有効
+
+  - _wb<10:00>
+
+  - _Korok::R37:
+      comment: 崖際
+
+  - WB + 空中WBs .dir([8:00])
+
+  - _npc<カッシーワ>:
+      coord: [-2778.84, 348.24, 206.35]
+      comment: 炎の矢装備
+
+  - _Sit::Night:
+      comment: 防具を外して夜にする
+      notes: 雨の場合は日記の所で夜にする
+
+  - 台座を起動:
+      icon: imp.
+      coord: [-2758.84, 348.24, 206.35]
+      comment: 9pm ~ 1am
+      notes:
+        - 赤い月を逃した場合、マップ達成率およそ -0.08%
+        - 完走までに赤い月はもう1-2回は現れるため、タイミングを見計らってモ・ラタニアの祠にワープし、WBかBLSSでクリアしに来る
+
+  - _Shrine::MijahRokee:
+      comment: ビタロック+古代矢OGEB(中位)
+
+  - _wb::speed<6:00>:
+      notes: ムジュラの仮面、耐火の石鎧、スノーブーツ装備
+
+  - _Korok::R72:
+      comment: バクダン矢
+
+  - _wb::hight<8:30>
+
+  - _Korok::R71:
+      comment: 岩の後ろ
+
+  - WBS .dir([11:30]) + 滑空 .dir([0:30])
+
+  - _Korok::R59:
+      comment: 小さな島
+      vars:
+        - counter-mazkoshia: .add(1) #ミィ・スゥの調整
+

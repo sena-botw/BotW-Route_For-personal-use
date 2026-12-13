@@ -1,0 +1,279 @@
+- ゲルド 1 / ナボリス:
+  - _Warp::Shrine::MoggLatan<5:30>:
+      color: "#bbbbff"
+  
+  - WB Super + 空中WB .dir([6:30])
+
+  - _Korok::G19
+
+  - WB .dir([10:30]) + 空中WB .dir([9:00])
+
+  - _Korok::G13:
+      comment: 木の先端
+
+  - WBH .dir([12:00]) + 空中WB .dir([10:00])
+
+  - _Korok::G10
+
+  - WBH .dir([9:00]) + 空中WB .dir([6:30]):
+      notes: 空中で四角が残らないように
+  
+  - _Korok::G12:
+      comment: 橋の上
+  
+  - _wb<5:00>
+
+  - _bow<氷を炎の矢で溶かす>:
+      icon-map: null
+  
+  - アイスウィズローブ:
+      icon-doc: kill
+  
+  - _weapon<アイスロッド>:
+      icon-map: null
+
+  - _material<夜光石,~10>:
+      icon-map: null
+      notes: 10個必要、火打ち石が出たら取る(11個必要)
+
+  - _Shrine::KuhTakkar:
+      notes: バクダンで氷を動かし、氷にビタロ3回、矢で上向きにして解除
+  
+  - _wb<8:00>
+
+  - _Boss::Talus::Frost:
+      coord: [-3558.72, 558.36, 1560.07]
+      comment: バクダン矢
+  
+  - _wb::hight<9:00>
+
+  - _material<イチゴ,10>:
+      coord: [-3657.69, 570.60, 1535.99]
+  
+  - _run<5:00>
+
+  - _Korok::G26
+
+  - _wb::hight<5:30>
+
+  - _Tower::Gerudo
+
+  - _npc<カッシーワ>:
+      icon-map: null
+      comment: 選択肢 2 - 1 - 1
+  
+  - _wb::speed<6:30>
+
+  - _Korok::W29
+  
+  - _wb::speed<6:30>
+
+  - _npc<ベンジャミン>:
+      icon-map: null
+      comment: のぞきの人
+  
+  - _Shrine::DaqoChisay:
+      notes: 電気装置の裏に回り込んでWB
+  
+  - _wb::super<2:30>
+  
+  - _npc<ヴィヴィアン>:
+      comment: 淑女装備を買う
+      coord: [-3259.27, 163.93, 2611.54]
+      presets: _Discover<カラカラバザール>
+  
+  - WB + 空中WB .dir([8:00]):
+      comment: 上を向いてラグ回避
+  
+  - _shop<氷 & 電気の矢 .dir(30)>:
+      coord: [-3858.45, 149.00, 2912.37]
+      comment: 電気の矢はルッタまで20以上残す
+      presets: _Discover<ゲルドの街>
+  
+  - _npc<ルージュ>:
+      coord: [-3892.04, 157.48, 2968.14]
+  
+  - _wb::speed<8:30>
+
+  - _Korok::W47:
+      comment: 骸骨の上
+  
+  - _wb<11:00>
+
+  - _Korok::W28
+
+  - _wb<10:30>
+
+  - _Korok::W18:
+      comment: 骸骨のてっぺん
+
+  - _wb<11:00>
+
+  - _Korok::W13:
+      comment: 骸骨のてっぺん
+
+  - _wb::hight<0:30>
+
+  - _Korok::W09:
+      comment: 骸骨のてっぺん
+
+  - 右ジャンプで落ちる .dir([3:00])
+
+  - _Shrine::KemaZoos:
+      notes: エレベータ右からWBH、四角設置までに1/4周ディレイを入れる
+
+  - _Warp::Shrine::KuhTakkar<2:00>:
+      color: "#ff00ff"
+      icon-map: null
+  
+  - _wb::speed<8:30>
+
+  - skew clipでアジトに侵入:
+      comment: 口笛を吹かないように
+      notes: 吹いてしまった場合、壁の中から幹部に古代矢
+
+  - _bow<二連弓>:
+      coord: [-3510.46, 442.51, 1297.31]
+      presets: _Discover<イーガ団のアジト>
+  
+  - コーガ様:
+      icon: kill
+      coord: [-3451.00, 440.69, 1321.50]
+      notes: OGEB 1 + 1 → OGEB 1 + 接射 → 鉄球、途中でskewを弱める
+  
+  - 自爆してラグドール解除
+
+  - _chest::special<雷鳴の兜>:
+      coord: [-3451.00, 440.69, 1341.50]
+      counter: .user-defined-split()
+
+  - _Warp::Shrine::DaqoChisay<6:30>:
+      color: "#00ffff"
+  
+  - _wb<7:00>:
+      comment: 上を向いてラグ回避
+      notes: 飛んだら四角起爆
+
+  - _npc<ルージュ>:
+      coord: [-3868.85, 166.67, 2948.96]
+      comment: 選択肢 1 - 2
+  
+  - _wb::super<4:00>
+
+  - _npc<ルージュ>:
+      coord: [-3420.68, 189.82, 3118.97]
+  
+  - スナザラシ .dir([5:00])
+
+  - _npc<パクト>:
+      coord: [-2968.22, 137.69, 3775.00]
+      notes: 祠チャレンジ - うるわしの美酒を求めて
+  
+  - WBでナボリスへ:
+      comment: ルージュの質問の選択肢は下
+      notes: ミニマップでナボリスの位置を確認して飛ぶ方向を調整
+  
+  - ナボリスの足にバクダン矢
+
+  - _Boss::VahNaboris:
+      comment: .gale(リーバルの猛り１－３)
+      notes: .bold(小型ガーディアンの写真)
+  
+  - _Boss::Thunderblight:
+      comment: 両手剣で盾を壊しビタロック+
+      notes: 炎の矢オオワシ2胴体 + 炎の矢OGEB1HS
+  
+  - ウルボザの怒り:
+      icon: naboris
+      counter: .user-defined-split()
+      movements:
+        - to: [-3772,2851]
+          warp: true
+  
+  - _run<4:00>
+
+  - _npc<ボテンサ>:
+      coord: [-3750,2874]
+      comment: 選択肢 1 - 1 - 2 - 1
+      notes: ミニチャレンジ - 八人目の英雄
+  
+  - スノーブーツ装備
+
+  - 走る / WB .dir([7:00])
+
+  - _npc<ルージュ>:
+      coord: [-3892.04, 157.48, 2968.14]
+  
+  - 雷鳴の兜を調べる
+
+  - _npc<隊長>:
+      coord: [-3912.83, 149.68, 2930.99]
+      notes: ミニチャレンジ - バレッタを探して
+
+  - _Sit::Noon
+  
+  - _npc<ロテイン>:
+      coord: [-3877.78, 151.99, 2881.72]
+      notes: 祠チャレンジ - 七人の英雄
+  
+  - _npc<バーの店主>:
+      coord: [-3856.93, 152.43, 2856.37]
+      notes: 祠チャレンジ - うるわしの美酒を求めて
+  
+  - _npc<イチゴの女の子>:
+      coord: [-3833,2852.75]
+      notes: ミニチャレンジ - 犯人は誰だ！
+  
+  - WBH Super .dir([0:30])
+
+  - _Location::NorthernIcehouse
+  
+  - BLSSで氷運び:
+      comment: 炎の矢で氷を小さくする
+      notes: 氷に密着しカメラを見下ろす形にして、上の面を撃つ
+  
+  - _npc<バーの店主>:
+      coord: [-3764.49, 141.00, 2699.75]
+  
+  - _wb::super<1:00>:
+      comment: 角度をつける、上を向いてラグ回避
+  
+  - _Shrine::DakoTah:
+      comment: .link([エレベーター左から先ひねりWB]https://x.com/ikurapan_botw/status/1633634393096060928?s=20)
+  
+  - _wb<2:00>:
+      coord: [-3160.5625,2037.074482]
+
+  - _Korok::G34
+  
+  - _wb<5:00>
+
+  - _Location::GerudoDesertGateway
+  
+  - _wb::hight<3:00>
+
+  - _Korok::W19:
+      comment: 崖際の角
+
+  - _Shrine::KayNoh:
+      notes: エレベーター左から、左から2本目の柵に望遠鏡で向きを合わせて丸バクダン出しのみ普通、他全て最速入力でWB
+  
+  - 滑空 .dir([11:30])
+
+  - _Korok::W15:
+      comment: 柱の上 岩は南に投げる
+      presets: _Discover<ゲルドキャニオン馬宿>
+  
+  - _npc<ゴマナ>:
+      coord: [-2811.31, 134.87, 2239.89]
+  
+  - ポーチを整理
+  
+  - _cook<ひんやり薬>:
+      icon-map: null
+      comment: ヒンヤリヤンマ .dir(1) + バネ .dir(1)
+  
+  - _npc<ピルエ>:
+      coord: [-2796.56, 134.90, 2240.07]
+      comment: .b-yellow(2回話して)ゴーゴーダケを渡す
+
