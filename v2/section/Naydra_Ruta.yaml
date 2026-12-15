@@ -1,7 +1,6 @@
 - ネルドラ / ルッタ:
   - _Warp::TechLab::Hateno<3:00>:
       color: "#ffff00"
-      counter: .counter-warp()
   
   - _wb::speed<2:30>
 

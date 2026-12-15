@@ -1,7 +1,6 @@
 - サトリ山 / メドーの石碑:
   - _Map%::Warp<Shrine::MoggLatan,8:30>:
       color: red
-      counter: .counter-warp()
 
   - _Sit::Night:
       comment: 夜が雨でなくなるまで

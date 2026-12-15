@@ -1,7 +1,6 @@
 - ナボリスの石碑:
   - _Map%::Warp<Beast::Naboris,7:00>:
       color: "#3c78d8"
-      counter: .counter-warp()
 
   - WBS .dir([2:30]) + 空中WB .dir([5:30]):
       comment: 1回目は低く
@@ -162,4 +161,6 @@
 
   - _Korok::W67:
       comment: サボテン、電気の矢
+
+  - _Map%::WarpSplit<ヤカー・マタ,1:00>
 

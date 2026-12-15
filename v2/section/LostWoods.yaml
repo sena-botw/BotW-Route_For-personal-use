@@ -1,7 +1,6 @@
 - 迷いの森:
   - _Warp::Shrine::ShaeMosah<10:00>:
       color: "#ff33ff"
-      counter: .counter-warp()
 
   - _wb::super<8:00>:
       comment: 飛んだら弓を外す

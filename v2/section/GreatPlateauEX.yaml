@@ -1,7 +1,6 @@
 - 一撃の試練:
   - _Warp::SOR<7:00>:
       color: "#ffff00"
-      counter: .counter-warp()
 
   - _run<7:00>
 
@@ -187,4 +186,6 @@
   - _npc<エノキダ>:
       comment: 2回話して、薪の束20を渡す
       coord: [3981.65, 233.41, -1599.11]
+
+  - _WarpSplit<シモ・イトセ,10:00>
 

@@ -1,4 +1,4 @@
-title: 100%EX(1.6.0)_Early-Ballad(v2)
+title: 100EX160_EarlyBallad(v2)
 version: 1.0
 route:
   use: ./main.yaml

@@ -1,7 +1,6 @@
 - ボックリン:
   - _Warp::Shrine::TalohNaeg<12:00>:
       color: "#ffff00"
-      counter: .counter-warp()
 
   - _wb::square<5:00>
 
@@ -42,7 +41,6 @@
       icon-priority: 1
       coord: [2069.45, 188.17, 1422.25]
       comment: 武器ポーチ+1、弓ポーチ+1
-      counter: .user-defined-split()
   
   - _wb<8:00>
 
@@ -61,7 +59,7 @@
 
   - _Korok::D18
 
-  - _Warp::Shrine::KayaWan<10:30>
+  - _Warp::Split<Shrine::KayaWan,10:30>
   
   - _run<3:30>
 
@@ -100,4 +98,6 @@
   - _wb<1:00>
 
   - _Korok::Z12
+
+  - _WarpSplit<モ・ラタニア,8:30>
 

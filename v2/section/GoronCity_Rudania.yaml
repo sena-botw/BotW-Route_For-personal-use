@@ -383,10 +383,9 @@
 
   - 四角バクダン、古代矢装備
 
-  - _Warp::Shrine::ShaeMosah<5:30>:
+  - _Warp::Split<Shrine::ShaeMosah,5:30>:
       color: "#bbbbff"
       icon-map: null
-      counter: .counter-warp()
 
   - _wb::square<7:00>:
       comment: 上を向いてラグ回避、飛んだら丸起爆
@@ -461,4 +460,6 @@
 
   - _npc<ブルドー>:
       coord: [1713.95, 498.05, -2446.92]
+
+  - _WarpSplit<回生の祠,7:00>
 

@@ -1,7 +1,6 @@
 - 手紙 / 中央ハイラル / 丘陵:
   - _Map%::Warp<Tower::DuelingPeaks,7:30>:
       color: "#ff0000"
-      counter: .counter-warp()
 
   - _wb<2:00>
 
@@ -773,4 +772,6 @@
 
   - _chest::special<ミドナの冠>:
       coord: [-1402.26, 113.92, 219.36]
+
+  - _Map%::WarpSplit<シャダ・アダ,11:00>
 

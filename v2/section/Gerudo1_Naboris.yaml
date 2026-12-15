@@ -1,7 +1,6 @@
 - ゲルド 1 / ナボリス:
   - _Warp::Shrine::MoggLatan<5:30>:
       color: "#bbbbff"
-      counter: .counter-warp()
   
   - WB Super + 空中WB .dir([6:30])
 
@@ -277,4 +276,6 @@
   - _npc<ピルエ>:
       coord: [-2796.56, 134.90, 2240.07]
       comment: .b-yellow(2回話して)ゴーゴーダケを渡す
+
+  - _WarpSplit<ハテノ古代研究所,3:00>
 

@@ -1,7 +1,6 @@
 - ゲルド 2 / ウルボザ＋:
   - _Map%::Warp<Shrine::KaamYatak,1:00>:
       color: "#00ff00"
-      counter: .counter-warp()
 
   - _wb::hight<6:30>:
       notes: 淑女の服装備
@@ -680,9 +679,8 @@
       icon-map: null
       comment: ポカポカヤンマを買う
 
-  - _Map%::Warp<Beast::Naboris,4:00>:
+  - _Map%::Warp::Split<Beast::Naboris,4:00>:
       color: "#ffff00"
-      counter: .counter-warp()
 
   - ビタロック装備
 
@@ -771,4 +769,6 @@
   - _npc<エノキダ>:
       coord: [3981.65, 233.41, -1599.11]
       comment: 2回話して薪の束30を渡す
+
+  - _Map%::WarpSplit<モ・ラタニア,8:30>
 
