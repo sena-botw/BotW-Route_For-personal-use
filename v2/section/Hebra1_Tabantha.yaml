@@ -161,7 +161,7 @@
 
   - _Korok::T19
 
-  - _Map%::Warp::Split<Shrine::ShadaNaw,0:30>:
+  - _Map%::Warp::Split<Shrine::ShadaNaw,0:30,シャダ・アダ>:
       color: "#ffff00"
 
   - WB .dir([5:00]) + 空中WB .dir([3:00]) + 空中WB .dir([6:00]):
@@ -313,7 +313,7 @@
   - _Korok::K05:
       comment: バレットタイム有効
 
-  - _Map%::Warp::Split<Beast::Medoh,8:00>:
+  - _Map%::Warp::Split<Beast::Medoh,8:00,ヴァ・メドー>:
       color: "#00ffff"
 
   - ビタロック装備

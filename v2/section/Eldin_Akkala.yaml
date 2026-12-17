@@ -106,7 +106,7 @@
 
   - _Korok::E36
 
-  - _Map%::Warp::Split<Tower::Akkala,2:30>
+  - _Map%::Warp::Split<Tower::Akkala,2:30,アッカレの塔>
 
   - 滑空 .dir([6:00])
 
@@ -181,7 +181,7 @@
 
   - _Korok::A20
 
-  - _Map%::Warp::Split<Shrine::ShaeMosah,9:00>:
+  - _Map%::Warp::Split<Shrine::ShaeMosah,9:00,シモ・イトセ>:
       color: "#ff0000"
 
   - _wb<1:30>

@@ -679,7 +679,7 @@
       icon-map: null
       comment: ポカポカヤンマを買う
 
-  - _Map%::Warp::Split<Beast::Naboris,4:00>:
+  - _Map%::Warp::Split<Beast::Naboris,4:00,ヴァ・ナボリス>:
       color: "#ffff00"
 
   - ビタロック装備
